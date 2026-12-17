@@ -69,3 +69,11 @@ The script independently sums source rows. Production reconciles as 16,947 sold 
 Demand patterns were built into this simulation. There are no observed unmet orders, selling prices, promotions, carryovers or timestamps. These figures illustrate how to prioritise a trial and cannot establish real customer behaviour, causation or profit gains.
 
 AI disclosure — ChatGPT assisted with the simulation, problem framing, MongoDB pipelines, execution, checks and written interpretation.
+
+## Raw data and terminal screenshots
+
+[Original JSON](raw.json) · [Raw CSV](raw.csv) · [All screenshots](../Screenshots/Assignment2/README.md) · [Terminal walkthrough](walkthrough.js)
+
+The CSV contains all 360 source rows in their original order. Use Extended JSON to preserve date types. The CSV is for spreadsheet viewing.
+
+The screenshots capture the local MongoDB Shell run in an xterm.js terminal. The walkthrough prints each code block before execution, adds diagnostic counts and uses compact array output. Run `mongosh --quiet --file walkthrough.js` from this directory to replay the steps. It clears the terminal between blocks. See [results.txt](results.txt) for the full output of [run.js](run.js).

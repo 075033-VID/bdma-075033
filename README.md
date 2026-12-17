@@ -22,3 +22,10 @@ Expect A1 PASS and A2 PASS. The scripts create VG_CampusLibrary_A1 and VG_Bakery
 Tested with MongoDB 7.0.14 and mongosh 2.5.6.
 
 AI disclosure — ChatGPT assisted with synthetic datasets, scripts, testing, interpretation and documentation.
+
+## Raw data and screenshots
+
+|Assignment|Source files|MongoDB Shell evidence|
+|---|---|---|
+|Library|[121 loan rows](assignment1/raw.csv) · [JSON](assignment1/raw.json) · [10 books](assignment1/books.csv)|[13 screenshots](Screenshots/Assignment1/README.md)|
+|Bakery|[360 product-days](assignment2/raw.csv) · [JSON](assignment2/raw.json)|[7 screenshots](Screenshots/Assignment2/README.md)|

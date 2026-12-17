@@ -78,3 +78,11 @@ The audit runs in mongosh before insertion and is repeated on the clean array. T
 The same reader can appear under several subjects. Subject totals reflect the number of copies and the fixed rotation. These data cannot establish student preferences or support a real acquisition budget.
 
 AI disclosure — ChatGPT assisted with dataset design, generation, validation, MongoDB commands, test execution and documentation.
+
+## Raw data and terminal screenshots
+
+[Original JSON](raw.json) · [Raw CSV](raw.csv) · [Book catalogue CSV](books.csv) · [All screenshots](../Screenshots/Assignment1/README.md) · [Terminal walkthrough](walkthrough.js)
+
+The CSV contains all 121 source rows in their original order. Use Extended JSON to preserve date types. The CSV is for spreadsheet viewing.
+
+The screenshots capture the local MongoDB Shell run in an xterm.js terminal. The walkthrough prints each code block before execution, adds diagnostic counts and uses compact array output. Run `mongosh --quiet --file walkthrough.js` from this directory to replay the steps. It clears the terminal between blocks. See [results.txt](results.txt) for the full output of [run.js](run.js).
