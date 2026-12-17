@@ -1,0 +1,1968 @@
+[
+  {
+    "_id": "L1001",
+    "bookId": "B101",
+    "reader": {
+      "code": "R101",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-01T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-08T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1002",
+    "bookId": "B102",
+    "reader": {
+      "code": "R108",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-02T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1003",
+    "bookId": "B103",
+    "reader": {
+      "code": "R115",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-03T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1008",
+    "bookId": "B108",
+    "reader": {
+      "code": "R113",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-02T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-09T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1009",
+    "bookId": "B109",
+    "reader": {
+      "code": "R120",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-03T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1010",
+    "bookId": "B110",
+    "reader": {
+      "code": "R127",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-01T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-08T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1011",
+    "bookId": "B101",
+    "reader": {
+      "code": "R134",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-23T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1012",
+    "bookId": "B102",
+    "reader": {
+      "code": "R104",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-24T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1013",
+    "bookId": "B103",
+    "reader": {
+      "code": "R111",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-22T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1014",
+    "bookId": "B104",
+    "reader": {
+      "code": "R118",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-23T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1015",
+    "bookId": "B105",
+    "reader": {
+      "code": "R125",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-24T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1016",
+    "bookId": "B106",
+    "reader": {
+      "code": "R132",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-22T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1017",
+    "bookId": "B107",
+    "reader": {
+      "code": "R102",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-23T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1018",
+    "bookId": "B108",
+    "reader": {
+      "code": "R109",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-17T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-24T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1019",
+    "bookId": "B109",
+    "reader": {
+      "code": "R116",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-22T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1020",
+    "bookId": "B110",
+    "reader": {
+      "code": "R123",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-16T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-01-23T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-01-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1021",
+    "bookId": "B101",
+    "reader": {
+      "code": "R130",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1022",
+    "bookId": "B102",
+    "reader": {
+      "code": "R137",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1023",
+    "bookId": "B103",
+    "reader": {
+      "code": "R107",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-30T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1024",
+    "bookId": "B104",
+    "reader": {
+      "code": "R114",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1025",
+    "bookId": "B105",
+    "reader": {
+      "code": "R121",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1026",
+    "bookId": "B106",
+    "reader": {
+      "code": "R128",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-30T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1027",
+    "bookId": "B107",
+    "reader": {
+      "code": "R135",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1028",
+    "bookId": "B108",
+    "reader": {
+      "code": "R105",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1029",
+    "bookId": "B109",
+    "reader": {
+      "code": "R112",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-01-30T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1030",
+    "bookId": "B110",
+    "reader": {
+      "code": "R119",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-01-31T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1031",
+    "bookId": "B101",
+    "reader": {
+      "code": "R126",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1032",
+    "bookId": "B102",
+    "reader": {
+      "code": "R133",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1033",
+    "bookId": "B103",
+    "reader": {
+      "code": "R103",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1034",
+    "bookId": "B104",
+    "reader": {
+      "code": "R110",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1035",
+    "bookId": "B105",
+    "reader": {
+      "code": "R117",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1036",
+    "bookId": "B106",
+    "reader": {
+      "code": "R124",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1037",
+    "bookId": "B107",
+    "reader": {
+      "code": "R131",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1038",
+    "bookId": "B108",
+    "reader": {
+      "code": "R101",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1039",
+    "bookId": "B109",
+    "reader": {
+      "code": "R108",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1040",
+    "bookId": "B110",
+    "reader": {
+      "code": "R115",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-02-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1041",
+    "bookId": "B101",
+    "reader": {
+      "code": "R122",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1042",
+    "bookId": "B102",
+    "reader": {
+      "code": "R129",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1043",
+    "bookId": "B103",
+    "reader": {
+      "code": "R136",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1044",
+    "bookId": "B104",
+    "reader": {
+      "code": "R106",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1045",
+    "bookId": "B105",
+    "reader": {
+      "code": "R113",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1046",
+    "bookId": "B106",
+    "reader": {
+      "code": "R120",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-02-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1047",
+    "bookId": "B107",
+    "reader": {
+      "code": "R127",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1048",
+    "bookId": "B108",
+    "reader": {
+      "code": "R134",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1049",
+    "bookId": "B109",
+    "reader": {
+      "code": "R104",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-02-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-05T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1050",
+    "bookId": "B110",
+    "reader": {
+      "code": "R111",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-06T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1051",
+    "bookId": "B101",
+    "reader": {
+      "code": "R118",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1052",
+    "bookId": "B102",
+    "reader": {
+      "code": "R125",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1053",
+    "bookId": "B103",
+    "reader": {
+      "code": "R132",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1054",
+    "bookId": "B104",
+    "reader": {
+      "code": "R102",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1055",
+    "bookId": "B105",
+    "reader": {
+      "code": "R109",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1056",
+    "bookId": "B106",
+    "reader": {
+      "code": "R116",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1057",
+    "bookId": "B107",
+    "reader": {
+      "code": "R123",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1058",
+    "bookId": "B108",
+    "reader": {
+      "code": "R130",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-19T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1059",
+    "bookId": "B109",
+    "reader": {
+      "code": "R137",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-13T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-20T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1060",
+    "bookId": "B110",
+    "reader": {
+      "code": "R107",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-14T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-03-21T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1061",
+    "bookId": "B101",
+    "reader": {
+      "code": "R114",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1062",
+    "bookId": "B102",
+    "reader": {
+      "code": "R121",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-03T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1063",
+    "bookId": "B103",
+    "reader": {
+      "code": "R128",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1064",
+    "bookId": "B104",
+    "reader": {
+      "code": "R135",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1065",
+    "bookId": "B105",
+    "reader": {
+      "code": "R105",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-03T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1066",
+    "bookId": "B106",
+    "reader": {
+      "code": "R112",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1067",
+    "bookId": "B107",
+    "reader": {
+      "code": "R119",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1068",
+    "bookId": "B108",
+    "reader": {
+      "code": "R126",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-03T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-03-31T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1069",
+    "bookId": "B109",
+    "reader": {
+      "code": "R133",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-28T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-04T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1070",
+    "bookId": "B110",
+    "reader": {
+      "code": "R103",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1071",
+    "bookId": "B101",
+    "reader": {
+      "code": "R110",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-10T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1072",
+    "bookId": "B102",
+    "reader": {
+      "code": "R117",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-11T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-18T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1073",
+    "bookId": "B103",
+    "reader": {
+      "code": "R124",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1074",
+    "bookId": "B104",
+    "reader": {
+      "code": "R131",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-10T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1075",
+    "bookId": "B105",
+    "reader": {
+      "code": "R101",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-11T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-18T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1076",
+    "bookId": "B106",
+    "reader": {
+      "code": "R108",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1077",
+    "bookId": "B107",
+    "reader": {
+      "code": "R115",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-10T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1078",
+    "bookId": "B108",
+    "reader": {
+      "code": "R122",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-11T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-18T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1079",
+    "bookId": "B109",
+    "reader": {
+      "code": "R129",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1080",
+    "bookId": "B110",
+    "reader": {
+      "code": "R136",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-10T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-17T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1081",
+    "bookId": "B101",
+    "reader": {
+      "code": "R106",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1082",
+    "bookId": "B102",
+    "reader": {
+      "code": "R113",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1083",
+    "bookId": "B103",
+    "reader": {
+      "code": "R120",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-24T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-01T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1084",
+    "bookId": "B104",
+    "reader": {
+      "code": "R127",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1085",
+    "bookId": "B105",
+    "reader": {
+      "code": "R134",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1086",
+    "bookId": "B106",
+    "reader": {
+      "code": "R104",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-24T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-01T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1087",
+    "bookId": "B107",
+    "reader": {
+      "code": "R111",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1088",
+    "bookId": "B108",
+    "reader": {
+      "code": "R118",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-04-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-04-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-04-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1089",
+    "bookId": "B109",
+    "reader": {
+      "code": "R125",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-04-24T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-01T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1090",
+    "bookId": "B110",
+    "reader": {
+      "code": "R132",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-04-25T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-02T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1091",
+    "bookId": "B101",
+    "reader": {
+      "code": "R102",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-07T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-14T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1092",
+    "bookId": "B102",
+    "reader": {
+      "code": "R109",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1093",
+    "bookId": "B103",
+    "reader": {
+      "code": "R116",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1094",
+    "bookId": "B104",
+    "reader": {
+      "code": "R123",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-07T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-14T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1095",
+    "bookId": "B105",
+    "reader": {
+      "code": "R130",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1096",
+    "bookId": "B106",
+    "reader": {
+      "code": "R137",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1097",
+    "bookId": "B107",
+    "reader": {
+      "code": "R107",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-07T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-14T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1098",
+    "bookId": "B108",
+    "reader": {
+      "code": "R114",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-08T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1099",
+    "bookId": "B109",
+    "reader": {
+      "code": "R121",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-09T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-16T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1100",
+    "bookId": "B110",
+    "reader": {
+      "code": "R128",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-07T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-14T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1101",
+    "bookId": "B101",
+    "reader": {
+      "code": "R135",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1102",
+    "bookId": "B102",
+    "reader": {
+      "code": "R105",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1103",
+    "bookId": "B103",
+    "reader": {
+      "code": "R112",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-21T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1104",
+    "bookId": "B104",
+    "reader": {
+      "code": "R119",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1105",
+    "bookId": "B105",
+    "reader": {
+      "code": "R126",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1106",
+    "bookId": "B106",
+    "reader": {
+      "code": "R133",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-21T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-31T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1107",
+    "bookId": "B107",
+    "reader": {
+      "code": "R103",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1108",
+    "bookId": "B108",
+    "reader": {
+      "code": "R110",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-05-23T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-30T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1109",
+    "bookId": "B109",
+    "reader": {
+      "code": "R117",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-05-21T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1110",
+    "bookId": "B110",
+    "reader": {
+      "code": "R124",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-05-22T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-05-29T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-05-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1111",
+    "bookId": "B101",
+    "reader": {
+      "code": "R131",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-13T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1112",
+    "bookId": "B102",
+    "reader": {
+      "code": "R101",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-11T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1113",
+    "bookId": "B103",
+    "reader": {
+      "code": "R108",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-06-05T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-12T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1114",
+    "bookId": "B104",
+    "reader": {
+      "code": "R115",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-13T00:00:00Z"
+    },
+    "returned": null
+  },
+  {
+    "_id": "L1115",
+    "bookId": "B105",
+    "reader": {
+      "code": "R122",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-11T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1116",
+    "bookId": "B106",
+    "reader": {
+      "code": "R129",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-06-05T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-12T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1117",
+    "bookId": "B107",
+    "reader": {
+      "code": "R136",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-13T00:00:00Z"
+    },
+    "returned": null
+  },
+  {
+    "_id": "L1118",
+    "bookId": "B108",
+    "reader": {
+      "code": "R106",
+      "course": "IB"
+    },
+    "issued": {
+      "$date": "2026-06-04T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-11T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1119",
+    "bookId": "B109",
+    "reader": {
+      "code": "R113",
+      "course": "BDA"
+    },
+    "issued": {
+      "$date": "2026-06-05T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-12T00:00:00Z"
+    },
+    "returned": {
+      "$date": "2026-06-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": "L1120",
+    "bookId": "B110",
+    "reader": {
+      "code": "R120",
+      "course": "PGDM"
+    },
+    "issued": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "due": {
+      "$date": "2026-06-13T00:00:00Z"
+    },
+    "returned": null
+  }
+]

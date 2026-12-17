@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "B101",
+    "title": "Financial Accounting",
+    "subject": "Finance"
+  },
+  {
+    "_id": "B102",
+    "title": "Business Statistics",
+    "subject": "Analytics"
+  },
+  {
+    "_id": "B103",
+    "title": "Consumer Behaviour",
+    "subject": "Marketing"
+  },
+  {
+    "_id": "B104",
+    "title": "Operations Planning",
+    "subject": "Operations"
+  },
+  {
+    "_id": "B105",
+    "title": "Corporate Finance",
+    "subject": "Finance"
+  },
+  {
+    "_id": "B106",
+    "title": "Data Management",
+    "subject": "Analytics"
+  },
+  {
+    "_id": "B107",
+    "title": "Brand Strategy",
+    "subject": "Marketing"
+  },
+  {
+    "_id": "B108",
+    "title": "Inventory Control",
+    "subject": "Operations"
+  },
+  {
+    "_id": "B109",
+    "title": "Investment Analysis",
+    "subject": "Finance"
+  },
+  {
+    "_id": "B110",
+    "title": "Business Forecasting",
+    "subject": "Analytics"
+  }
+]

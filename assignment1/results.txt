@@ -1,0 +1,111 @@
+Before
+{
+  "rows": 121,
+  "issues": {
+    "course": [
+      "L1001"
+    ],
+    "issueDate": [
+      "L1002",
+      "L1007"
+    ],
+    "dueDate": [
+      "L1003"
+    ],
+    "unknownBook": [
+      "L1004"
+    ],
+    "missingOrBadReader": [
+      "L1005"
+    ],
+    "returnDate": [
+      "L1006"
+    ],
+    "duplicate": [
+      "L1008"
+    ]
+  }
+}
+After
+{
+  "rows": 116,
+  "issues": {}
+}
+Sample loan
+{
+  "_id": "L1001",
+  "bookId": "B101",
+  "reader": {
+    "code": "R101",
+    "course": "BDA"
+  },
+  "issued": "2026-01-01T00:00:00.000Z",
+  "due": "2026-01-08T00:00:00.000Z",
+  "returned": "2026-01-03T00:00:00.000Z"
+}
+Sample book
+{
+  "_id": "B101",
+  "title": "Financial Accounting",
+  "subject": "Finance"
+}
+Q1 | Loan status
+{
+  "total": 116,
+  "open": 3,
+  "lateReturns": 49,
+  "onTime": 64
+}
+Q2 | Overdue at snapshot
+[]
+Q3 | Latest three BDA loans
+[
+  {
+    "_id": "L1111",
+    "bookId": "B101",
+    "reader": {
+      "code": "R131"
+    },
+    "issued": "2026-06-06T00:00:00.000Z"
+  },
+  {
+    "_id": "L1119",
+    "bookId": "B109",
+    "reader": {
+      "code": "R113"
+    },
+    "issued": "2026-06-05T00:00:00.000Z"
+  },
+  {
+    "_id": "L1112",
+    "bookId": "B102",
+    "reader": {
+      "code": "R101"
+    },
+    "issued": "2026-06-04T00:00:00.000Z"
+  }
+]
+Q4 | Subject activity
+[
+  {
+    "_id": "Analytics",
+    "loans": 35,
+    "distinctReaders": 26
+  },
+  {
+    "_id": "Finance",
+    "loans": 35,
+    "distinctReaders": 26
+  },
+  {
+    "_id": "Marketing",
+    "loans": 23,
+    "distinctReaders": 18
+  },
+  {
+    "_id": "Operations",
+    "loans": 23,
+    "distinctReaders": 19
+  }
+]
+A1 PASS

@@ -1,0 +1,3962 @@
+[
+  {
+    "_id": "2026-07-01_0",
+    "day": {
+      "$date": "2026-07-01T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 60,
+    "waste": 7,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-01_1",
+    "day": {
+      "$date": "2026-07-01T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 51,
+    "waste": 11,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-01_2",
+    "day": {
+      "$date": "2026-07-01T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 44,
+    "waste": 2,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-01_3",
+    "day": {
+      "$date": "2026-07-01T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 37,
+    "waste": 1,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-02_0",
+    "day": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 60,
+    "waste": 9,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-02_1",
+    "day": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 50,
+    "waste": 7,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-02_2",
+    "day": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 36,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-02_3",
+    "day": {
+      "$date": "2026-07-02T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 24,
+    "waste": 12,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-03_0",
+    "day": {
+      "$date": "2026-07-03T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 66,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-03_1",
+    "day": {
+      "$date": "2026-07-03T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-03_2",
+    "day": {
+      "$date": "2026-07-03T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 45,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-03_3",
+    "day": {
+      "$date": "2026-07-03T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 25,
+    "waste": 9,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-04_0",
+    "day": {
+      "$date": "2026-07-04T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 64,
+    "waste": 7,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-04_1",
+    "day": {
+      "$date": "2026-07-04T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-04_2",
+    "day": {
+      "$date": "2026-07-04T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 47,
+    "waste": 1,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-04_3",
+    "day": {
+      "$date": "2026-07-04T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-05_0",
+    "day": {
+      "$date": "2026-07-05T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 70,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-05_1",
+    "day": {
+      "$date": "2026-07-05T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-05_2",
+    "day": {
+      "$date": "2026-07-05T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 47,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-05_3",
+    "day": {
+      "$date": "2026-07-05T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-06_0",
+    "day": {
+      "$date": "2026-07-06T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 56,
+    "waste": 14,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-06_1",
+    "day": {
+      "$date": "2026-07-06T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 59,
+    "waste": 3,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-06_2",
+    "day": {
+      "$date": "2026-07-06T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 39,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-06_3",
+    "day": {
+      "$date": "2026-07-06T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 33,
+    "waste": 1,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-07_0",
+    "day": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-07_1",
+    "day": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 56,
+    "waste": 5,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-07_2",
+    "day": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 35,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-07_3",
+    "day": {
+      "$date": "2026-07-07T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-08_0",
+    "day": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 62,
+    "waste": 8,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-08_1",
+    "day": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 59,
+    "waste": 3,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-08_2",
+    "day": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 25,
+    "waste": 21,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-08_3",
+    "day": {
+      "$date": "2026-07-08T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 30,
+    "waste": 6,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-09_0",
+    "day": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-09_1",
+    "day": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-09_2",
+    "day": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 37,
+    "waste": 10,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-09_3",
+    "day": {
+      "$date": "2026-07-09T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-10_0",
+    "day": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 67,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-10_1",
+    "day": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-10_2",
+    "day": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 34,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-10_3",
+    "day": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 28,
+    "waste": 5,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-11_0",
+    "day": {
+      "$date": "2026-07-11T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 65,
+    "waste": 6,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-11_1",
+    "day": {
+      "$date": "2026-07-11T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 63,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-11_2",
+    "day": {
+      "$date": "2026-07-11T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 39,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-11_3",
+    "day": {
+      "$date": "2026-07-11T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 26,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-12_0",
+    "day": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 59,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-12_1",
+    "day": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-12_2",
+    "day": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 39,
+    "waste": 4,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-12_3",
+    "day": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 38,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-13_0",
+    "day": {
+      "$date": "2026-07-13T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 71,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-13_1",
+    "day": {
+      "$date": "2026-07-13T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 63,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-13_2",
+    "day": {
+      "$date": "2026-07-13T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 34,
+    "waste": 10,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-13_3",
+    "day": {
+      "$date": "2026-07-13T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 37,
+    "sold": 37,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-14_0",
+    "day": {
+      "$date": "2026-07-14T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 64,
+    "waste": 6,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-14_1",
+    "day": {
+      "$date": "2026-07-14T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 50,
+    "waste": 11,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-14_2",
+    "day": {
+      "$date": "2026-07-14T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 38,
+    "waste": 7,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-14_3",
+    "day": {
+      "$date": "2026-07-14T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 37,
+    "sold": 26,
+    "waste": 11,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-15_0",
+    "day": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 73,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-15_1",
+    "day": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-15_2",
+    "day": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 27,
+    "waste": 20,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-15_3",
+    "day": {
+      "$date": "2026-07-15T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 33,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-16_0",
+    "day": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 67,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-16_1",
+    "day": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 61,
+    "waste": 1,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-16_2",
+    "day": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 35,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-16_3",
+    "day": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 33,
+    "waste": 2,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-17_0",
+    "day": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 66,
+    "waste": 3,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-17_1",
+    "day": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 62,
+    "waste": 1,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-17_2",
+    "day": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 27,
+    "waste": 15,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-17_3",
+    "day": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 27,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-18_0",
+    "day": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-18_1",
+    "day": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-18_2",
+    "day": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 36,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-18_3",
+    "day": {
+      "$date": "2026-07-18T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 27,
+    "waste": 9,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-19_0",
+    "day": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 70,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-19_1",
+    "day": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-19_2",
+    "day": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 44,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-19_3",
+    "day": {
+      "$date": "2026-07-19T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 34,
+    "waste": 2,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-20_0",
+    "day": {
+      "$date": "2026-07-20T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 65,
+    "waste": 4,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-20_1",
+    "day": {
+      "$date": "2026-07-20T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 51,
+    "waste": 8,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-20_2",
+    "day": {
+      "$date": "2026-07-20T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 34,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-20_3",
+    "day": {
+      "$date": "2026-07-20T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 24,
+    "waste": 9,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-21_0",
+    "day": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 70,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-21_1",
+    "day": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 51,
+    "waste": 8,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-21_2",
+    "day": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 38,
+    "waste": 9,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-21_3",
+    "day": {
+      "$date": "2026-07-21T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 38,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-22_0",
+    "day": {
+      "$date": "2026-07-22T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 55,
+    "waste": 16,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-22_1",
+    "day": {
+      "$date": "2026-07-22T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 61,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-22_2",
+    "day": {
+      "$date": "2026-07-22T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 26,
+    "waste": 21,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-22_3",
+    "day": {
+      "$date": "2026-07-22T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 34,
+    "waste": 4,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-23_0",
+    "day": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 70,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-23_1",
+    "day": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 50,
+    "waste": 13,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-23_2",
+    "day": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 34,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-23_3",
+    "day": {
+      "$date": "2026-07-23T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 24,
+    "waste": 8,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-24_0",
+    "day": {
+      "$date": "2026-07-24T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 64,
+    "waste": 7,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-24_1",
+    "day": {
+      "$date": "2026-07-24T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-24_2",
+    "day": {
+      "$date": "2026-07-24T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 38,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-24_3",
+    "day": {
+      "$date": "2026-07-24T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 32,
+    "waste": 3,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-25_0",
+    "day": {
+      "$date": "2026-07-25T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 58,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-25_1",
+    "day": {
+      "$date": "2026-07-25T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 61,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-25_2",
+    "day": {
+      "$date": "2026-07-25T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 42,
+    "waste": 5,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-25_3",
+    "day": {
+      "$date": "2026-07-25T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-26_0",
+    "day": {
+      "$date": "2026-07-26T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-26_1",
+    "day": {
+      "$date": "2026-07-26T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-26_2",
+    "day": {
+      "$date": "2026-07-26T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 42,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-26_3",
+    "day": {
+      "$date": "2026-07-26T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 29,
+    "waste": 3,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-27_0",
+    "day": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 73,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-27_1",
+    "day": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-27_2",
+    "day": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 41,
+    "waste": 1,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-27_3",
+    "day": {
+      "$date": "2026-07-27T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 34,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-28_0",
+    "day": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 58,
+    "waste": 15,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-28_1",
+    "day": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-28_2",
+    "day": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 28,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-28_3",
+    "day": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-29_0",
+    "day": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 70,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-29_1",
+    "day": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-29_2",
+    "day": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 37,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-29_3",
+    "day": {
+      "$date": "2026-07-29T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 22,
+    "waste": 14,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-30_0",
+    "day": {
+      "$date": "2026-07-30T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 60,
+    "waste": 12,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-30_1",
+    "day": {
+      "$date": "2026-07-30T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-30_2",
+    "day": {
+      "$date": "2026-07-30T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 33,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-30_3",
+    "day": {
+      "$date": "2026-07-30T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-07-31_0",
+    "day": {
+      "$date": "2026-07-31T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 56,
+    "waste": 15,
+    "cost": 24
+  },
+  {
+    "_id": "2026-07-31_1",
+    "day": {
+      "$date": "2026-07-31T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 52,
+    "waste": 9,
+    "cost": 12
+  },
+  {
+    "_id": "2026-07-31_2",
+    "day": {
+      "$date": "2026-07-31T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 33,
+    "waste": 14,
+    "cost": 30
+  },
+  {
+    "_id": "2026-07-31_3",
+    "day": {
+      "$date": "2026-07-31T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 34,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-01_0",
+    "day": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 64,
+    "waste": 3,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-01_1",
+    "day": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-01_2",
+    "day": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 38,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-01_3",
+    "day": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 29,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-02_0",
+    "day": {
+      "$date": "2026-08-02T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 60,
+    "waste": 9,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-02_1",
+    "day": {
+      "$date": "2026-08-02T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-02_2",
+    "day": {
+      "$date": "2026-08-02T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 47,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-02_3",
+    "day": {
+      "$date": "2026-08-02T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-03_0",
+    "day": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 58,
+    "waste": 10,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-03_1",
+    "day": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-03_2",
+    "day": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 43,
+    "waste": 3,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-03_3",
+    "day": {
+      "$date": "2026-08-03T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-04_0",
+    "day": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 64,
+    "waste": 4,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-04_1",
+    "day": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-04_2",
+    "day": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 39,
+    "waste": 5,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-04_3",
+    "day": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 34,
+    "waste": 4,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-05_0",
+    "day": {
+      "$date": "2026-08-05T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 71,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-05_1",
+    "day": {
+      "$date": "2026-08-05T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-05_2",
+    "day": {
+      "$date": "2026-08-05T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 31,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-05_3",
+    "day": {
+      "$date": "2026-08-05T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 36,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-06_0",
+    "day": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-06_1",
+    "day": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-06_2",
+    "day": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 42,
+    "waste": 3,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-06_3",
+    "day": {
+      "$date": "2026-08-06T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 29,
+    "waste": 5,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-07_0",
+    "day": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 68,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-07_1",
+    "day": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 56,
+    "waste": 2,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-07_2",
+    "day": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 31,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-07_3",
+    "day": {
+      "$date": "2026-08-07T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 23,
+    "waste": 13,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-08_0",
+    "day": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 71,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-08_1",
+    "day": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-08_2",
+    "day": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 42,
+    "waste": 5,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-08_3",
+    "day": {
+      "$date": "2026-08-08T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-09_0",
+    "day": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 58,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-09_1",
+    "day": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-09_2",
+    "day": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 31,
+    "waste": 16,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-09_3",
+    "day": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-10_0",
+    "day": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 61,
+    "waste": 10,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-10_1",
+    "day": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-10_2",
+    "day": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 38,
+    "waste": 4,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-10_3",
+    "day": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 29,
+    "waste": 9,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-11_0",
+    "day": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 68,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-11_1",
+    "day": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-11_2",
+    "day": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 32,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-11_3",
+    "day": {
+      "$date": "2026-08-11T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-12_0",
+    "day": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 60,
+    "waste": 8,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-12_1",
+    "day": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-12_2",
+    "day": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 27,
+    "waste": 20,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-12_3",
+    "day": {
+      "$date": "2026-08-12T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 27,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-13_0",
+    "day": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 55,
+    "waste": 15,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-13_1",
+    "day": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-13_2",
+    "day": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 35,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-13_3",
+    "day": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 27,
+    "waste": 8,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-14_0",
+    "day": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-14_1",
+    "day": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 56,
+    "waste": 1,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-14_2",
+    "day": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 37,
+    "waste": 7,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-14_3",
+    "day": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 22,
+    "waste": 11,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-15_0",
+    "day": {
+      "$date": "2026-08-15T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 71,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-15_1",
+    "day": {
+      "$date": "2026-08-15T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-15_2",
+    "day": {
+      "$date": "2026-08-15T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 35,
+    "waste": 13,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-15_3",
+    "day": {
+      "$date": "2026-08-15T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 37,
+    "sold": 27,
+    "waste": 10,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-16_0",
+    "day": {
+      "$date": "2026-08-16T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 70,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-16_1",
+    "day": {
+      "$date": "2026-08-16T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-16_2",
+    "day": {
+      "$date": "2026-08-16T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 38,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-16_3",
+    "day": {
+      "$date": "2026-08-16T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 25,
+    "waste": 10,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-17_0",
+    "day": {
+      "$date": "2026-08-17T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 70,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-17_1",
+    "day": {
+      "$date": "2026-08-17T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 50,
+    "waste": 13,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-17_2",
+    "day": {
+      "$date": "2026-08-17T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 35,
+    "waste": 9,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-17_3",
+    "day": {
+      "$date": "2026-08-17T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 24,
+    "waste": 8,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-18_0",
+    "day": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 55,
+    "waste": 14,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-18_1",
+    "day": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 63,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-18_2",
+    "day": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 35,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-18_3",
+    "day": {
+      "$date": "2026-08-18T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 32,
+    "waste": 3,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-19_0",
+    "day": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 56,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-19_1",
+    "day": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-19_2",
+    "day": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 40,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-19_3",
+    "day": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 29,
+    "waste": 3,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-20_0",
+    "day": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 67,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-20_1",
+    "day": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-20_2",
+    "day": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 32,
+    "waste": 14,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-20_3",
+    "day": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 30,
+    "waste": 2,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-21_0",
+    "day": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 59,
+    "waste": 10,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-21_1",
+    "day": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 53,
+    "waste": 6,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-21_2",
+    "day": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 28,
+    "waste": 19,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-21_3",
+    "day": {
+      "$date": "2026-08-21T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-22_0",
+    "day": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 62,
+    "waste": 9,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-22_1",
+    "day": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-22_2",
+    "day": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 44,
+    "waste": 1,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-22_3",
+    "day": {
+      "$date": "2026-08-22T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 34,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-23_0",
+    "day": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-23_1",
+    "day": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-23_2",
+    "day": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 45,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-23_3",
+    "day": {
+      "$date": "2026-08-23T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-24_0",
+    "day": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 63,
+    "waste": 6,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-24_1",
+    "day": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-24_2",
+    "day": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 32,
+    "waste": 14,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-24_3",
+    "day": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 33,
+    "waste": 5,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-25_0",
+    "day": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 57,
+    "waste": 15,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-25_1",
+    "day": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-25_2",
+    "day": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 35,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-25_3",
+    "day": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 29,
+    "waste": 4,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-26_0",
+    "day": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 65,
+    "waste": 6,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-26_1",
+    "day": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 56,
+    "waste": 4,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-26_2",
+    "day": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 40,
+    "waste": 3,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-26_3",
+    "day": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 26,
+    "waste": 12,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-27_0",
+    "day": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 67,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-27_1",
+    "day": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-27_2",
+    "day": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 25,
+    "waste": 18,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-27_3",
+    "day": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 37,
+    "sold": 22,
+    "waste": 15,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-28_0",
+    "day": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 56,
+    "waste": 17,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-28_1",
+    "day": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 59,
+    "waste": 2,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-28_2",
+    "day": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 33,
+    "waste": 9,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-28_3",
+    "day": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 37,
+    "sold": 37,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-29_0",
+    "day": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 72,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-29_1",
+    "day": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 61,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-29_2",
+    "day": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 32,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-29_3",
+    "day": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 38,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-30_0",
+    "day": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-30_1",
+    "day": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 62,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-30_2",
+    "day": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 43,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-30_3",
+    "day": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 34,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-08-31_0",
+    "day": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 68,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-08-31_1",
+    "day": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-08-31_2",
+    "day": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 25,
+    "waste": 20,
+    "cost": 30
+  },
+  {
+    "_id": "2026-08-31_3",
+    "day": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 26,
+    "waste": 12,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-01_0",
+    "day": {
+      "$date": "2026-09-01T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 57,
+    "waste": 13,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-01_1",
+    "day": {
+      "$date": "2026-09-01T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 54,
+    "waste": 5,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-01_2",
+    "day": {
+      "$date": "2026-09-01T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 42,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-01_3",
+    "day": {
+      "$date": "2026-09-01T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 28,
+    "waste": 4,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-02_0",
+    "day": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 59,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-02_1",
+    "day": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-02_2",
+    "day": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 25,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-02_3",
+    "day": {
+      "$date": "2026-09-02T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 32,
+    "waste": 3,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-03_0",
+    "day": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 64,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-03_1",
+    "day": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 58,
+    "waste": 5,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-03_2",
+    "day": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 30,
+    "waste": 12,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-03_3",
+    "day": {
+      "$date": "2026-09-03T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 23,
+    "waste": 15,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-04_0",
+    "day": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 59,
+    "waste": 13,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-04_1",
+    "day": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 49,
+    "waste": 14,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-04_2",
+    "day": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 33,
+    "waste": 14,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-04_3",
+    "day": {
+      "$date": "2026-09-04T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 26,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-05_0",
+    "day": {
+      "$date": "2026-09-05T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 63,
+    "waste": 8,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-05_1",
+    "day": {
+      "$date": "2026-09-05T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-05_2",
+    "day": {
+      "$date": "2026-09-05T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 33,
+    "waste": 15,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-05_3",
+    "day": {
+      "$date": "2026-09-05T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 33,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-06_0",
+    "day": {
+      "$date": "2026-09-06T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 56,
+    "waste": 13,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-06_1",
+    "day": {
+      "$date": "2026-09-06T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-06_2",
+    "day": {
+      "$date": "2026-09-06T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 45,
+    "waste": 1,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-06_3",
+    "day": {
+      "$date": "2026-09-06T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 33,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-07_0",
+    "day": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 62,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-07_1",
+    "day": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-07_2",
+    "day": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 40,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-07_3",
+    "day": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 33,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-08_0",
+    "day": {
+      "$date": "2026-09-08T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 66,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-08_1",
+    "day": {
+      "$date": "2026-09-08T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 59,
+    "waste": 2,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-08_2",
+    "day": {
+      "$date": "2026-09-08T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 33,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-08_3",
+    "day": {
+      "$date": "2026-09-08T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 22,
+    "waste": 13,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-09_0",
+    "day": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 67,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-09_1",
+    "day": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-09_2",
+    "day": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 44,
+    "sold": 44,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-09_3",
+    "day": {
+      "$date": "2026-09-09T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 22,
+    "waste": 14,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-10_0",
+    "day": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 67,
+    "sold": 66,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-10_1",
+    "day": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-10_2",
+    "day": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 40,
+    "waste": 2,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-10_3",
+    "day": {
+      "$date": "2026-09-10T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 33,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-11_0",
+    "day": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 69,
+    "waste": 4,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-11_1",
+    "day": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 51,
+    "waste": 10,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-11_2",
+    "day": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 42,
+    "waste": 5,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-11_3",
+    "day": {
+      "$date": "2026-09-11T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 23,
+    "waste": 15,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-12_0",
+    "day": {
+      "$date": "2026-09-12T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 59,
+    "waste": 14,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-12_1",
+    "day": {
+      "$date": "2026-09-12T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-12_2",
+    "day": {
+      "$date": "2026-09-12T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 38,
+    "waste": 10,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-12_3",
+    "day": {
+      "$date": "2026-09-12T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 28,
+    "waste": 7,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-13_0",
+    "day": {
+      "$date": "2026-09-13T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 68,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-13_1",
+    "day": {
+      "$date": "2026-09-13T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-13_2",
+    "day": {
+      "$date": "2026-09-13T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 35,
+    "waste": 11,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-13_3",
+    "day": {
+      "$date": "2026-09-13T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 25,
+    "waste": 8,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-14_0",
+    "day": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 72,
+    "sold": 68,
+    "waste": 4,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-14_1",
+    "day": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 51,
+    "waste": 7,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-14_2",
+    "day": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 30,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-14_3",
+    "day": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 21,
+    "waste": 11,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-15_0",
+    "day": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 62,
+    "waste": 9,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-15_1",
+    "day": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-15_2",
+    "day": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 31,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-15_3",
+    "day": {
+      "$date": "2026-09-15T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 27,
+    "waste": 8,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-16_0",
+    "day": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 55,
+    "waste": 16,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-16_1",
+    "day": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-16_2",
+    "day": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 43,
+    "sold": 36,
+    "waste": 7,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-16_3",
+    "day": {
+      "$date": "2026-09-16T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 24,
+    "waste": 10,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-17_0",
+    "day": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 70,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-17_1",
+    "day": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 61,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-17_2",
+    "day": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 32,
+    "waste": 13,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-17_3",
+    "day": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 35,
+    "sold": 35,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-18_0",
+    "day": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 70,
+    "waste": 1,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-18_1",
+    "day": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 58,
+    "sold": 58,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-18_2",
+    "day": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 34,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-18_3",
+    "day": {
+      "$date": "2026-09-18T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-19_0",
+    "day": {
+      "$date": "2026-09-19T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 73,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-19_1",
+    "day": {
+      "$date": "2026-09-19T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 63,
+    "sold": 63,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-19_2",
+    "day": {
+      "$date": "2026-09-19T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 46,
+    "waste": 0,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-19_3",
+    "day": {
+      "$date": "2026-09-19T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 38,
+    "sold": 38,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-20_0",
+    "day": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 58,
+    "waste": 10,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-20_1",
+    "day": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 59,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-20_2",
+    "day": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 38,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-20_3",
+    "day": {
+      "$date": "2026-09-20T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 32,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-21_0",
+    "day": {
+      "$date": "2026-09-21T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-21_1",
+    "day": {
+      "$date": "2026-09-21T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 62,
+    "sold": 59,
+    "waste": 3,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-21_2",
+    "day": {
+      "$date": "2026-09-21T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 27,
+    "waste": 19,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-21_3",
+    "day": {
+      "$date": "2026-09-21T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 22,
+    "waste": 11,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-22_0",
+    "day": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 58,
+    "waste": 15,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-22_1",
+    "day": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-22_2",
+    "day": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 42,
+    "sold": 36,
+    "waste": 6,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-22_3",
+    "day": {
+      "$date": "2026-09-22T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 30,
+    "waste": 2,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-23_0",
+    "day": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 59,
+    "waste": 9,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-23_1",
+    "day": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 60,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-23_2",
+    "day": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 32,
+    "waste": 16,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-23_3",
+    "day": {
+      "$date": "2026-09-23T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 26,
+    "waste": 10,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-24_0",
+    "day": {
+      "$date": "2026-09-24T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 71,
+    "sold": 60,
+    "waste": 11,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-24_1",
+    "day": {
+      "$date": "2026-09-24T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 53,
+    "waste": 8,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-24_2",
+    "day": {
+      "$date": "2026-09-24T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 46,
+    "sold": 38,
+    "waste": 8,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-24_3",
+    "day": {
+      "$date": "2026-09-24T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 32,
+    "sold": 28,
+    "waste": 4,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-25_0",
+    "day": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 69,
+    "sold": 69,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-25_1",
+    "day": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 59,
+    "sold": 49,
+    "waste": 10,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-25_2",
+    "day": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 47,
+    "sold": 30,
+    "waste": 17,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-25_3",
+    "day": {
+      "$date": "2026-09-25T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 33,
+    "waste": 1,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-26_0",
+    "day": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 68,
+    "sold": 68,
+    "waste": 0,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-26_1",
+    "day": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 61,
+    "sold": 61,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-26_2",
+    "day": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 45,
+    "sold": 31,
+    "waste": 14,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-26_3",
+    "day": {
+      "$date": "2026-09-26T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 34,
+    "sold": 34,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-27_0",
+    "day": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 73,
+    "sold": 68,
+    "waste": 5,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-27_1",
+    "day": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 57,
+    "sold": 57,
+    "waste": 0,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-27_2",
+    "day": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 43,
+    "waste": 5,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-27_3",
+    "day": {
+      "$date": "2026-09-27T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 36,
+    "sold": 36,
+    "waste": 0,
+    "cost": 42
+  },
+  {
+    "_id": "2026-09-28_0",
+    "day": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "product": "Milk bread",
+    "made": 70,
+    "sold": 68,
+    "waste": 2,
+    "cost": 24
+  },
+  {
+    "_id": "2026-09-28_1",
+    "day": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "product": "Masala bun",
+    "made": 60,
+    "sold": 59,
+    "waste": 1,
+    "cost": 12
+  },
+  {
+    "_id": "2026-09-28_2",
+    "day": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "product": "Brownie",
+    "made": 48,
+    "sold": 32,
+    "waste": 16,
+    "cost": 30
+  },
+  {
+    "_id": "2026-09-28_3",
+    "day": {
+      "$date": "2026-09-28T00:00:00Z"
+    },
+    "product": "Croissant",
+    "made": 33,
+    "sold": 29,
+    "waste": 4,
+    "cost": 42
+  }
+]

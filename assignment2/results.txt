@@ -1,0 +1,149 @@
+Audit
+{
+  "rows": 360,
+  "errors": {
+    "duplicate": 0,
+    "missing": 0,
+    "date": 0,
+    "categoryOrCost": 0,
+    "type": 0,
+    "range": 0,
+    "balance": 0,
+    "badKey": 0
+  }
+}
+Audit
+{
+  "rows": 360,
+  "errors": {
+    "duplicate": 0,
+    "missing": 0,
+    "date": 0,
+    "categoryOrCost": 0,
+    "type": 0,
+    "range": 0,
+    "balance": 0,
+    "badKey": 0
+  }
+}
+Days for masala buns
+90
+P1 | Discard cost
+[
+  {
+    "_id": "Brownie",
+    "days": 90,
+    "made": 4071,
+    "sold": 3240,
+    "discarded": 831,
+    "wasteINR": 24930
+  },
+  {
+    "_id": "Croissant",
+    "days": 90,
+    "made": 3113,
+    "sold": 2705,
+    "discarded": 408,
+    "wasteINR": 17136
+  },
+  {
+    "_id": "Milk bread",
+    "days": 90,
+    "made": 6303,
+    "sold": 5788,
+    "discarded": 515,
+    "wasteINR": 12360
+  },
+  {
+    "_id": "Masala bun",
+    "days": 90,
+    "made": 5387,
+    "sold": 5214,
+    "discarded": 173,
+    "wasteINR": 2076
+  }
+]
+P2 | Sellout frequency
+[
+  {
+    "_id": {
+      "product": "Masala bun",
+      "weekend": true
+    },
+    "days": 26,
+    "fullSales": 26,
+    "pct": 100
+  },
+  {
+    "_id": {
+      "product": "Croissant",
+      "weekend": true
+    },
+    "days": 26,
+    "fullSales": 17,
+    "pct": 65.38
+  },
+  {
+    "_id": {
+      "product": "Masala bun",
+      "weekend": false
+    },
+    "days": 64,
+    "fullSales": 36,
+    "pct": 56.25
+  },
+  {
+    "_id": {
+      "product": "Milk bread",
+      "weekend": true
+    },
+    "days": 26,
+    "fullSales": 11,
+    "pct": 42.31
+  },
+  {
+    "_id": {
+      "product": "Croissant",
+      "weekend": false
+    },
+    "days": 64,
+    "fullSales": 18,
+    "pct": 28.12
+  },
+  {
+    "_id": {
+      "product": "Brownie",
+      "weekend": true
+    },
+    "days": 26,
+    "fullSales": 7,
+    "pct": 26.92
+  },
+  {
+    "_id": {
+      "product": "Milk bread",
+      "weekend": false
+    },
+    "days": 64,
+    "fullSales": 16,
+    "pct": 25
+  },
+  {
+    "_id": {
+      "product": "Brownie",
+      "weekend": false
+    },
+    "days": 64,
+    "fullSales": 3,
+    "pct": 4.69
+  }
+]
+Source totals
+{
+  "made": 18874,
+  "sold": 16947,
+  "discarded": 1927,
+  "wasteINR": 56502,
+  "fullSales": 134
+}
+A2 PASS
